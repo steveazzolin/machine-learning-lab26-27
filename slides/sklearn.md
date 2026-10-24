@@ -46,7 +46,7 @@ Download or clone the course repository from
 
 [https://github.com/steveazzolin/machine-learning-lab26-27](https://github.com/steveazzolin/machine-learning-lab26-27)
 
-and download `main.ipynb` from [Google Drive](https://drive.google.com/file/d/16pydEj4tkuwo_7Wtvjx2z2e-SzjXlU9l/view?usp=sharing).
+The notebook is `notebooks/LAB1_sklearn/main.ipynb`.
 
 ---
 
@@ -68,10 +68,10 @@ pip install jupyter
 
 **3. Navigate to the Project Folder**
 
-Use the terminal to move into the `sklearn` directory:
+Use the terminal to move into the lab directory:
 
 ```bash
-cd path/to/sklearn
+cd path/to/machine-learning-lab26-27/notebooks/LAB1_sklearn
 ```
 
 Then launch Jupyter Notebook:
@@ -140,3 +140,8 @@ Compare the performance of multiple classifiers such as:
 * SVM
 
 Perform hyperparameter tuning and report the evaluation metrics (e.g., accuracy, precision, recall, F1-score).
+
+Then compare your best model with an **AutoML** system: [auto-sklearn](https://automl.github.io/auto-sklearn/) searches preprocessing, model and hyperparameters for you (see the last section of the notebook).
+
+* Does it beat your hand-tuned model? With which time budget?
+* Which pipelines end up in its final ensemble (`leaderboard()`)?

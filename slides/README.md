@@ -1,41 +1,46 @@
-# Slides for the Course
+# Slides for the Labs
 
-All the slides are available in `pdf` format.
+The slides of each lab are written in Markdown and compiled to PDF ([LaTeX Beamer](https://ctan.org/pkg/beamer)) with [pandoc](https://pandoc.org/). The compiled PDFs are in [`pdfs/`](pdfs/).
+
+| Lab | Source | PDF |
+|-----|--------|-----|
+| [LAB1 – Scikit-learn](../notebooks/LAB1_sklearn/) | [`sklearn.md`](sklearn.md) | [`pdfs/sklearn.pdf`](pdfs/sklearn.pdf) |
+| [LAB3 – Unsupervised Learning](../notebooks/LAB3_unsupervised/) | [`unsupervised.md`](unsupervised.md) | [`pdfs/unsupervised.pdf`](pdfs/unsupervised.pdf) |
+| [LAB4 – Reinforcement Learning](../notebooks/LAB4_RL/) | [`reinforcement_learning.md`](reinforcement_learning.md) | [`pdfs/reinforcement_learning.pdf`](pdfs/reinforcement_learning.pdf) |
+
+## Folder Content
+
+| Path | Description |
+|------|-------------|
+| `*.md` | Slide sources. The YAML header sets title, authors and Beamer theme; each `#` heading starts a new slide and `---` separates slides |
+| `preamble.tex` | LaTeX packages and settings included in every presentation |
+| `imgs/` | Figures, logos and QR codes used in the slides |
+| `pdfs/` | Compiled presentations |
+| `build-slides.sh` | Helper script to compile one presentation |
 
 ## Generate the Slides
 
-In order to generate the presentation slides, be sure you have [pandoc](https://pandoc.org/) and [LaTeX](https://www.latex-project.org/) installed.
-
-To check the requirements you can run the following lines (the output will depend on the version you have installed):
+Make sure you have [pandoc](https://pandoc.org/) and [LaTeX](https://www.latex-project.org/) installed (the output of these commands depends on the version you have installed):
 
 ```sh
 pandoc --version
-
-pandoc 2.14.0.3
-```
-
-```sh
 pdflatex --version
-
-pdfTeX 3.141592653-2.6-1.40.22 (TeX Live 2021)
 ```
 
-### Compile the Markdown
-
-To generate the beamer presentation run the following command:
+Then, **from this folder**, use `build-slides.sh` with the name of the slides you want to generate (without the extension):
 
 ```sh
-pandoc main.md --include-in-header=preamble.tex -t beamer -o main.pdf
+./build-slides.sh sklearn          # → pdfs/sklearn.pdf
 ```
 
-Altrnatively use the `build-slides.sh` file passing the name of the slides you want to generate:
+This is equivalent to running pandoc directly:
 
 ```sh
-./build-slides.sh sklearn
+pandoc sklearn.md --include-in-header=preamble.tex -t beamer -o pdfs/sklearn.pdf
 ```
 
-Once the slides have been generated, you can open them with your favourite document viewer (for instance [Zathura](https://pwmt.org/projects/zathura/installation/))
+Once the slides have been generated, you can open them with your favourite document viewer (for instance [Zathura](https://pwmt.org/projects/zathura/installation/)):
 
 ```sh
-zathura main.pdf
+zathura pdfs/sklearn.pdf
 ```

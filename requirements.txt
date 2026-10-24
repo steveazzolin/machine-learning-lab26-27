@@ -1,0 +1,25 @@
+# Python >= 3.10 (TabPFN does not support older versions)
+
+# Scientific stack (all labs)
+numpy
+scipy
+pandas
+matplotlib
+seaborn
+scikit-learn
+
+# Jupyter, to run the notebooks locally
+jupyterlab
+notebook
+
+# LAB1_sklearn: tabular foundation model
+tabpfn
+
+# LAB3_unsupervised: UMAP
+umap-learn
+
+# LAB4_RL: environments and neural networks
+gymnasium
+torch
+torchvision
+tqdm
