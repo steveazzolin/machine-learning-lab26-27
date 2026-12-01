@@ -70,22 +70,12 @@ The images are normalized channel-wise with the mean and standard deviation of t
 
 ### 5. Modern Vision: Foundation Models
 
-* The **Vision Transformer (ViT)**: the image is split into patches, which are processed like the words of a sentence, with patch and position embeddings, a [CLS] token and **self-attention**. Its weaker inductive bias with respect to CNNs is why it needs to be pre-trained on a lot of data.
+* The **Vision Transformer (ViT)**: the image is split into patches, which are processed like the words of a sentence, with patch and position embeddings, a [CLS] token and **self-attention**.
 * Load **DINOv2** ViT-S/14 (22M parameters, pre-trained by Meta on 142 million images *without labels*) from the Hugging Face Hub with `transformers`.
 * Resize and normalize the images as the pretrained model expects, and extract the [CLS] features (384 numbers per image) with the **frozen** network, in half precision.
 * **t-SNE** (see [LAB2](../LAB2_unsupervised/)) of raw pixels vs. DINOv2 features: the classes are mixed in pixel space, but well separated in feature space.
 * **Linear probing:** a logistic regression (scikit-learn) on top of the features, with its regularization chosen on the validation set.
 
-### What to Expect
-
-Test accuracy obtained by the notebook on a Colab T4 GPU (your numbers may differ slightly):
-
-| Model | Trained parameters | Test accuracy |
-|---|---|---|
-| MLP | 1.7M | ≈ 51% |
-| LeNet-5 | 62k | ≈ 63% |
-| LeNet-5 + Batch Normalization + Dropout | 62k | ≈ 66% |
-| DINOv2 ViT-S/14 (frozen) + linear probe | 3.9k | ≈ 98% |
 
 ---
 
@@ -109,9 +99,8 @@ Suggested datasets, all available in [`torchvision.datasets`](https://docs.pytor
 
 More exercises on the notebook:
 
-* Run the Optuna search with a longer training budget per trial (e.g., 15 epochs): does it choose a larger dropout?
 * **Fine-tune** the ViT instead of freezing it: add a `nn.Linear(384, 10)` head on top of `pooler_output` and train the whole network with a small learning rate (e.g., `1e-5`) for one or two epochs.
-* Log your runs to [Weights & Biases](https://wandb.ai/) (see *For you at home* at the end of the notebook), e.g. all the trials of an Optuna study, and compare them in a single dashboard.
+* Log your runs to [Weights & Biases](https://wandb.ai/), e.g. all the trials of an Optuna study, and compare them in a single dashboard.
 
 ---
 
