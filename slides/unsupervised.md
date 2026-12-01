@@ -48,7 +48,7 @@ No local installation required.
 pip install -r requirements.txt
 ```
 
-3. Open `notebooks/LAB3_unsupervised/unsupervised-lab-CS.ipynb`:
+3. Open `notebooks/LAB2_unsupervised/unsupervised-lab-CS.ipynb`:
 
 ```bash
 jupyter-notebook

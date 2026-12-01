@@ -15,11 +15,19 @@ notebook
 # LAB1_sklearn: tabular foundation model
 tabpfn
 
-# LAB3_unsupervised: UMAP
+# LAB2_unsupervised: UMAP
 umap-learn
 
-# LAB4_RL: environments and neural networks
-gymnasium
+# LAB3_RL and LAB4_pytorch: neural networks
 torch
 torchvision
+
+# LAB3_RL: environments
+gymnasium
 tqdm
+
+# LAB4_pytorch: model summaries, hyperparameter search, pretrained models, experiment tracking
+torchsummary
+optuna
+transformers
+wandb

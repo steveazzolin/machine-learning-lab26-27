@@ -5,8 +5,9 @@ The slides of each lab are written in Markdown and compiled to PDF ([LaTeX Beame
 | Lab | Source | PDF |
 |-----|--------|-----|
 | [LAB1 – Scikit-learn](../notebooks/LAB1_sklearn/) | [`sklearn.md`](sklearn.md) | [`pdfs/sklearn.pdf`](pdfs/sklearn.pdf) |
-| [LAB3 – Unsupervised Learning](../notebooks/LAB3_unsupervised/) | [`unsupervised.md`](unsupervised.md) | [`pdfs/unsupervised.pdf`](pdfs/unsupervised.pdf) |
-| [LAB4 – Reinforcement Learning](../notebooks/LAB4_RL/) | [`reinforcement_learning.md`](reinforcement_learning.md) | [`pdfs/reinforcement_learning.pdf`](pdfs/reinforcement_learning.pdf) |
+| [LAB2 – Unsupervised Learning](../notebooks/LAB2_unsupervised/) | [`unsupervised.md`](unsupervised.md) | [`pdfs/unsupervised.pdf`](pdfs/unsupervised.pdf) |
+| [LAB3 – Reinforcement Learning](../notebooks/LAB3_RL/) | [`reinforcement_learning.md`](reinforcement_learning.md) | [`pdfs/reinforcement_learning.pdf`](pdfs/reinforcement_learning.pdf) |
+| [LAB4 – PyTorch and Neural Networks](../notebooks/LAB4_pytorch/) | [`pytorch.md`](pytorch.md) | [`pdfs/pytorch.pdf`](pdfs/pytorch.pdf) |
 
 ## Folder Content
 

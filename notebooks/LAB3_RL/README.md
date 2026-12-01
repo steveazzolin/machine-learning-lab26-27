@@ -1,6 +1,6 @@
-# LAB4 – Reinforcement Learning
+# LAB3 – Reinforcement Learning
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/steveazzolin/machine-learning-lab26-27/blob/master/notebooks/LAB4_RL/main.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/steveazzolin/machine-learning-lab26-27/blob/master/notebooks/LAB3_RL/main.ipynb)
 
 **Notebook:** [`main.ipynb`](main.ipynb) · **Slides:** [`reinforcement_learning.pdf`](../../slides/pdfs/reinforcement_learning.pdf)
 
@@ -13,7 +13,7 @@ We use [Gymnasium](https://gymnasium.farama.org/), the standard library of RL en
 ## How to Run It
 
 * **Google Colab:** click on the badge above and run the cells from the top. All the required packages (`gymnasium`, `torch`, ...) are pre-installed on Colab. A GPU is not needed: the networks are tiny.
-* **Locally:** follow the [Getting Started](../../README.md#getting-started) section of the main README, then open `notebooks/LAB4_RL/main.ipynb` from Jupyter.
+* **Locally:** follow the [Getting Started](../../README.md#getting-started) section of the main README, then open `notebooks/LAB3_RL/main.ipynb` from Jupyter.
 
 This notebook does not need any other file: the environment is provided by Gymnasium.
 

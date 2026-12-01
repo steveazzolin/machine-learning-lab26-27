@@ -11,9 +11,10 @@ Each lab is a self-contained [Jupyter notebook](https://jupyter.org/) that mixes
 | Lab | Topics | Notebook | Colab | Slides |
 |-----|--------|----------|-------|--------|
 | [LAB1 – Scikit-learn](notebooks/LAB1_sklearn/) | SVMs, kernels, decision trees, random forests, cross-validation, a full ML workflow, TabPFN, auto-sklearn | [`main.ipynb`](notebooks/LAB1_sklearn/main.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/steveazzolin/machine-learning-lab26-27/blob/master/notebooks/LAB1_sklearn/main.ipynb) | [PDF](slides/pdfs/sklearn.pdf) |
-| [LAB3 – Unsupervised Learning](notebooks/LAB3_unsupervised/) (CS) | K-means, GMMs, DBSCAN, PCA, t-SNE, UMAP | [`unsupervised-lab-CS.ipynb`](notebooks/LAB3_unsupervised/unsupervised-lab-CS.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/steveazzolin/machine-learning-lab26-27/blob/master/notebooks/LAB3_unsupervised/unsupervised-lab-CS.ipynb) | [PDF](slides/pdfs/unsupervised.pdf) |
-| [LAB3 – Unsupervised Learning](notebooks/LAB3_unsupervised/) (AIS) | K-means, GMMs, DBSCAN, PCA, t-SNE | [`unsupervised-lab-AIS.ipynb`](notebooks/LAB3_unsupervised/unsupervised-lab-AIS.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/steveazzolin/machine-learning-lab26-27/blob/master/notebooks/LAB3_unsupervised/unsupervised-lab-AIS.ipynb) | [PDF](slides/pdfs/unsupervised.pdf) |
-| [LAB4 – Reinforcement Learning](notebooks/LAB4_RL/) | SARSA, Q-learning, Deep Q-learning, World Models | [`main.ipynb`](notebooks/LAB4_RL/main.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/steveazzolin/machine-learning-lab26-27/blob/master/notebooks/LAB4_RL/main.ipynb) | [PDF](slides/pdfs/reinforcement_learning.pdf) |
+| [LAB2 – Unsupervised Learning](notebooks/LAB2_unsupervised/) (CS) | K-means, GMMs, DBSCAN, PCA, t-SNE, UMAP | [`unsupervised-lab-CS.ipynb`](notebooks/LAB2_unsupervised/unsupervised-lab-CS.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/steveazzolin/machine-learning-lab26-27/blob/master/notebooks/LAB2_unsupervised/unsupervised-lab-CS.ipynb) | [PDF](slides/pdfs/unsupervised.pdf) |
+| [LAB2 – Unsupervised Learning](notebooks/LAB2_unsupervised/) (AIS) | K-means, GMMs, DBSCAN, PCA, t-SNE | [`unsupervised-lab-AIS.ipynb`](notebooks/LAB2_unsupervised/unsupervised-lab-AIS.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/steveazzolin/machine-learning-lab26-27/blob/master/notebooks/LAB2_unsupervised/unsupervised-lab-AIS.ipynb) | [PDF](slides/pdfs/unsupervised.pdf) |
+| [LAB3 – Reinforcement Learning](notebooks/LAB3_RL/) | SARSA, Q-learning, Deep Q-learning, World Models | [`main.ipynb`](notebooks/LAB3_RL/main.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/steveazzolin/machine-learning-lab26-27/blob/master/notebooks/LAB3_RL/main.ipynb) | [PDF](slides/pdfs/reinforcement_learning.pdf) |
+| [LAB4 – PyTorch and Neural Networks](notebooks/LAB4_pytorch/) | MLPs, CNNs (LeNet-5), dropout, batch normalization, hyperparameter search with Optuna, Vision Transformers (DINOv2) | [`main.ipynb`](notebooks/LAB4_pytorch/main.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/steveazzolin/machine-learning-lab26-27/blob/master/notebooks/LAB4_pytorch/main.ipynb) | [PDF](slides/pdfs/pytorch.pdf) |
 
 Every lab folder has its own `README.md` describing the content of the notebook, the files it uses and the take-home exercises.
 
@@ -31,14 +32,16 @@ machine-learning-lab26-27/
 │   │   ├── data/           ← datasets (wine quality, glass)
 │   │   ├── img/            ← figures shown in the notebook
 │   │   └── utils/lib.py    ← plotting and data-generation helpers
-│   ├── LAB3_unsupervised/
+│   ├── LAB2_unsupervised/
 │   │   ├── unsupervised-lab-CS.ipynb
 │   │   ├── unsupervised-lab-AIS.ipynb
 │   │   ├── data/           ← wine dataset
 │   │   ├── img/            ← figures shown in the notebooks
 │   │   └── utils/plot_utils.py
-│   └── LAB4_RL/
-│       └── main.ipynb      ← self-contained, Gymnasium provides the environment
+│   ├── LAB3_RL/
+│   │   └── main.ipynb      ← self-contained, Gymnasium provides the environment
+│   └── LAB4_pytorch/
+│       └── main.ipynb      ← self-contained, torchvision downloads CIFAR-10
 └── slides/                 ← Markdown sources and PDFs of the lab slides
 ```
 
@@ -53,9 +56,9 @@ Each notebook only uses the files of its own folder (with paths such as `data/..
 Click on the **Open in Colab** badge of the lab in the table above. The notebook opens in your browser, running on a free Google machine.
 
 * The first code cell of each notebook downloads the material it needs (datasets, helper functions) from this repository, so **run the cells in order**, starting from the top.
-* The packages that are not pre-installed on Colab (e.g., `tabpfn`, `umap-learn`) are installed by the notebook itself with `pip`.
+* The packages that are not pre-installed on Colab (e.g., `tabpfn`, `optuna`, `umap-learn`) are installed by the notebook itself with `pip`.
 * Changes are not saved to this repository: use *File → Save a copy in Drive* to keep your work.
-* Some sections (TabPFN, Deep Q-learning) run faster on a GPU: *Runtime → Change runtime type → T4 GPU*.
+* LAB4, and some sections of the other labs (TabPFN, Deep Q-learning), run much faster on a GPU: *Runtime → Change runtime type → T4 GPU*.
 
 ### Option 2: Your Own Machine
 

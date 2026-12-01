@@ -48,7 +48,7 @@ No GPU needed: everything runs on the CPU.
 pip install -r requirements.txt
 ```
 
-3. Open `notebooks/LAB4_RL/main.ipynb`:
+3. Open `notebooks/LAB3_RL/main.ipynb`:
 
 ```bash
 jupyter-notebook

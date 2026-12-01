@@ -1,9 +1,9 @@
-# LAB3 – Unsupervised Learning
+# LAB2 – Unsupervised Learning
 
 | Notebook | For | Colab |
 |----------|-----|-------|
-| [`unsupervised-lab-CS.ipynb`](unsupervised-lab-CS.ipynb) | Computer Science students | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/steveazzolin/machine-learning-lab26-27/blob/master/notebooks/LAB3_unsupervised/unsupervised-lab-CS.ipynb) |
-| [`unsupervised-lab-AIS.ipynb`](unsupervised-lab-AIS.ipynb) | Artificial Intelligence Systems students | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/steveazzolin/machine-learning-lab26-27/blob/master/notebooks/LAB3_unsupervised/unsupervised-lab-AIS.ipynb) |
+| [`unsupervised-lab-CS.ipynb`](unsupervised-lab-CS.ipynb) | Computer Science students | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/steveazzolin/machine-learning-lab26-27/blob/master/notebooks/LAB2_unsupervised/unsupervised-lab-CS.ipynb) |
+| [`unsupervised-lab-AIS.ipynb`](unsupervised-lab-AIS.ipynb) | Artificial Intelligence Systems students | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/steveazzolin/machine-learning-lab26-27/blob/master/notebooks/LAB2_unsupervised/unsupervised-lab-AIS.ipynb) |
 
 **Slides:** [`unsupervised.pdf`](../../slides/pdfs/unsupervised.pdf)
 
@@ -19,7 +19,7 @@ The two notebooks are identical, except that the **CS** version also has a secti
 ## How to Run It
 
 * **Google Colab:** click on the badge of your notebook and run the cells from the top. The first code cell clones this repository and copies the `data/` and `utils/` folders next to the notebook. The CS notebook installs `umap-learn` by itself.
-* **Locally:** follow the [Getting Started](../../README.md#getting-started) section of the main README, then open the notebook from `notebooks/LAB3_unsupervised/` in Jupyter. The first cell finds `utils/` already in place and does nothing.
+* **Locally:** follow the [Getting Started](../../README.md#getting-started) section of the main README, then open the notebook from `notebooks/LAB2_unsupervised/` in Jupyter. The first cell finds `utils/` already in place and does nothing.
 
 The notebooks read files through relative paths (`data/...`, `utils/...`), so they must be run from this folder.
 
