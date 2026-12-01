@@ -41,7 +41,8 @@ machine-learning-lab26-27/
 │   ├── LAB3_RL/
 │   │   └── main.ipynb      ← self-contained, Gymnasium provides the environment
 │   └── LAB4_pytorch/
-│       └── main.ipynb      ← self-contained, torchvision downloads CIFAR-10
+│       ├── main.ipynb      ← torchvision downloads CIFAR-10
+│       └── img/            ← figures shown in the notebook
 └── slides/                 ← Markdown sources and PDFs of the lab slides
 ```
 
